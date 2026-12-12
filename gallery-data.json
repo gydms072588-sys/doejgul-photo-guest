@@ -2,14 +2,51 @@
   "brand": "#됒굴포토",
   "watermarkOpacity": 0.5,
   "schemaVersion": 3,
-  "revision": 1,
+  "revision": 1797063399482,
   "defaultPriceGil": 50,
   "applicationTitle": "신청서 안내",
   "applicationSubtitle": "촬영 샘플 안내",
   "publicPrepaidGil": null,
   "applicationForm": {
     "intro": "신청 양식에 이상이 있다면 사진사에게 문의해 주세요.",
-    "fields": []
+    "fields": [
+      {
+        "id": "sample",
+        "label": "샘플 사용 가능 여부",
+        "help": "O/X",
+        "required": false
+      },
+      {
+        "id": "time",
+        "label": "선호 시간대",
+        "help": "",
+        "required": false
+      },
+      {
+        "id": "applicant",
+        "label": "신청자 닉네임@서버",
+        "help": "",
+        "required": false
+      },
+      {
+        "id": "people",
+        "label": "인원",
+        "help": "단체는 4인까지 받습니다",
+        "required": false
+      },
+      {
+        "id": "type",
+        "label": "타입",
+        "help": "",
+        "required": false
+      },
+      {
+        "id": "mood",
+        "label": "분위기",
+        "help": "",
+        "required": false
+      }
+    ]
   },
   "stickers": {
     "frogLabel": "사진사 PICK",
@@ -29,12 +66,13 @@
         {
           "id": "guest-sample-01",
           "number": 1,
-          "src": "",
+          "src": "photos/guest-sample-01-d1b19d24-e723-46c1-9e82-f26f39a93896.png",
           "caption": "",
           "ownerPick": false,
           "priceMode": "default",
           "customPriceGil": null,
-          "priceNote": ""
+          "priceNote": "",
+          "sha256": "3cba7ebde9e91c1352aaaf4e2f025e0533525e4597294421301adbc1f0b9c716"
         },
         {
           "id": "guest-sample-02",
@@ -145,6 +183,26 @@
           "priceMode": "default",
           "customPriceGil": null,
           "priceNote": ""
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-823ab6b8-143e-44ac-8964-071ab0adc68b",
+          "number": 13,
+          "src": "",
+          "caption": "",
+          "ownerPick": false
+        },
+        {
+          "priceMode": "default",
+          "customPriceGil": null,
+          "priceNote": "",
+          "id": "sample-c1d3b7af-e2f0-4994-9cc6-155e7b3396f7",
+          "number": 14,
+          "src": "",
+          "caption": "",
+          "ownerPick": false
         }
       ]
     }
